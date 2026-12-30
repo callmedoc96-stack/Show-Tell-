@@ -2,7 +2,7 @@
 
 ## What is the app and what does it do?
 
-Show+Tell is a straightforward and simple photo edit application that I commissioned with one singular purpose in mind: Take my photos of lined notebook sketches, cleanup the ruling and margin lines, make it monochrome, and make it more legible 
+Show+Tell is a straightforward and simple photo edit application for Windows that I commissioned with one singular purpose in mind: Take my photos of lined notebook sketches, cleanup the ruling and margin lines, make it monochrome, and make it more legible 
 
 <img width="2548" height="1384" alt="Screenshot 2026-12-30 120723" src="https://github.com/user-attachments/assets/7617976c-2654-45a2-8e9a-b520e60e5ff1" />
 
