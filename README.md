@@ -12,7 +12,9 @@ Due to my increasing hand problems, I cannot digitalize more of my work like I u
 
 ## How do you use it?
 
-Show+Tell was made to be uncomplicated and it couldn't be any easier. Drag and drop your photo into the app or search for it using the Show option. You then select Tell and it will process your photo. You have two options to view the before and after for comparison. Single mode has the after result, and by selecting and holding the middle button at the bottom, it will show the before. Releasing it will show the after. Double will show you them side by side!
+Show+Tell was made to be uncomplicated and it couldn't be any easier. Drag and drop your photo into the app or search for it using the Show option. You then select Tell and it will process your photo. You have two options to view the before and after for comparison. Single mode has the after result, and by selecting and holding the middle button at the bottom, it will show the before. Releasing it will show the after. Double will show you them side by side! 
+
+It also has a light and dark mode for those of you with more sensitive eyes!
 
 <img width="565" height="499" alt="App Icon 2" src="https://github.com/user-attachments/assets/d35f479f-22fa-40ae-82f4-6d2fce1a975d" />
                      
