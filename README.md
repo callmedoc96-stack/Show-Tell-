@@ -1,4 +1,5 @@
 <img width="2471" height="610" alt="App Name" src="https://github.com/user-attachments/assets/689998f1-d03f-45dd-9fe3-b2b3705449ff" />
+
 ## What is the app and what does it do?
 
 Show+Tell is a straightforward and simple photo edit application that I commissioned with one singular purpose in mind: Take my photos of lined notebook sketches, cleanup the ruling and margin lines, and make it more legible. 
