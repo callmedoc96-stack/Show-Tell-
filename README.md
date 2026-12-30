@@ -8,11 +8,11 @@ Show+Tell is a straightforward and simple photo edit application that I commissi
 
 ## Why was it made? How is the quality?
 
-Due to my increasing hand problems, I cannot digitalize more of my work like I used to. This is to help with the overall quality of the sketches I do share. The applications isn't perfect, and your results will vary in quality. I do cleanups and minor fixes here and there after in either paint or Krita. This app's main feature is helping reduce the work that will need to be done for edits. I also wanted an app that was light and portable, with local image processing. No online servers, no browser based apps that require a sign up and agreements to collect your information.
+Due to my increasing hand problems, I cannot digitalize more of my work like I used to. This is to help with the overall quality of the sketches I do share. The application isn't perfect, and your results will vary in quality. I do cleanups and minor fixes here and there after in either paint or Krita. This app's main feature currently is helping reduce the work that will need to be done for edits, but it cannot take care of everything. I also wanted an app that was light and portable, with local image processing. No online servers, no browser based apps that require a sign up or agreements to collect your art and information.
 
 ## How do you use it?
 
-Show+Tell was made to be uncomplicated and it couldn't be any easier. Drag and drop your photo into the app or search for it using the Show option. You then select Tell and it will process your photo. You have two options to view the before and after for comparison. Single mode has the after result, and by selecting and holding the middle button at the bottom, it will show the before. Releasing it will show the after. Double will show you them side by side! 
+Show+Tell was made to be uncomplicated and it couldn't be any easier. Drag and drop your photo into the app or search for it using the Show option. You then select Tell and it will process your photo. You have two options to view the before and after for comparison. Single mode has the after result, and by selecting and holding the middle button at the bottom, it will show the before. Releasing it will show the after as an overlay. Double will show you them side by side! 
 
 It also has a light and dark mode for those of you with more sensitive eyes!
 
