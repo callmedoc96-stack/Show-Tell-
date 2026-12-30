@@ -8,7 +8,7 @@ Show+Tell is a straightforward and simple photo edit application that I commissi
 
 ## Why was it made? How is the quality?
 
-Due to my increasing hand problems, I cannot digitalize more of my work like I used to. This is to help with the overall quality of the sketches I do share. The applications isn't perfect, and your results will vary in quality. I do cleanups and minor fixes here and there after in either paint or Krita. This app's main feature is helping reduce the work that will need to be done for edits. 
+Due to my increasing hand problems, I cannot digitalize more of my work like I used to. This is to help with the overall quality of the sketches I do share. The applications isn't perfect, and your results will vary in quality. I do cleanups and minor fixes here and there after in either paint or Krita. This app's main feature is helping reduce the work that will need to be done for edits. I also wanted an app that was light and portable, with local image processing. No online servers, no browser based apps that require a sign up and agreements to collect your information.
 
 ## How do you use it?
 
@@ -22,4 +22,10 @@ Currently at this time, no. Because I commissioned this from a developer group, 
 
 <img width="858" height="533" alt="better" src="https://github.com/user-attachments/assets/1b3e8f81-9c5e-4aa8-9079-25a2c315d2ba" />
 
-I don't just want this app to be for me. As an artist, I want Show+Tell to help fellow artist too, especially those with limited means or who want just that little extra bit of quality. 
+I don't just want this app to be for me. As an artist, I want Show+Tell to help fellow artist too, especially those with limited means or who want just that little extra bit of quality to feel encouraged and share more of their art. 
+
+Are you a programmer? Got an interest in editors? The source code is available for Show+Tell. It uses Python, and it's yours to build with. Alter its output, add new features, and improve it the way you want to. I more than welcome it, I encourage it so you can help others show and tell!
+
+So go ahead, change the name, alter the layout and add your own theme, port it to an OS that supports it, give it your own creative spin and either you can contact me here to add it (with full credits to you of course), or make your own github repo! This app isn't just mine, it's yours as well. It's everyone's.
+
+I hope you enjoy what this app has to offer, flaws and all, and I hope it helps you like it has been helping me!
