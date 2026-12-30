@@ -1,11 +1,15 @@
 <img width="2471" height="610" alt="App Name" src="https://github.com/user-attachments/assets/689998f1-d03f-45dd-9fe3-b2b3705449ff" />
 ## What is the app and what does it do?
+
 Show+Tell is a straightforward and simple photo edit application that I commissioned with one singular purpose in mind: Take my photos of lined notebook sketches, cleanup the ruling and margin lines, and make it more legible. 
 <img width="2548" height="1384" alt="Screenshot 2026-12-30 120723" src="https://github.com/user-attachments/assets/7617976c-2654-45a2-8e9a-b520e60e5ff1" />
 ## Why was it made? How is the quality?
 Due to my increasing hand problems, I cannot digitalize more of my work like I used to. This is to help with the overall quality of the sketches I do share. The applications isn't perfect, and your results will vary in quality. I do cleanups and minor fixes here and there after in either paint or Krita. This app's main feature is helping reduce the work that will need to be done for edits. 
-<img width="565" height="499" alt="App Icon 2" src="https://github.com/user-attachments/assets/64e7e879-8160-4398-98a0-657947e9222e" />
+                     <img width="565" height="499" alt="App Icon 2" src="https://github.com/user-attachments/assets/64e7e879-8160-4398-98a0-657947e9222e" />
 ## Will there be updates and patches for this app?
 Currently at this time, no. Because I commissioned this from a developer group, for any additions, it would require more costs, and I'm rather strained as it is. However, if you are interested in helping, I would be grateful to hear from you!
-<img width="1000" height="541" alt="better" src="https://github.com/user-attachments/assets/1350b506-ca13-4543-9257-3f0bee78a209" />
+
+<img width="858" height="533" alt="better" src="https://github.com/user-attachments/assets/1b3e8f81-9c5e-4aa8-9079-25a2c315d2ba" />
+
+
 I don't just want this app to be for me. As an artist, I want Show+Tell to help fellow artist too, especially those with limited means or who want just that little extra bit of quality. 
