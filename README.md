@@ -26,8 +26,8 @@ Currently at this time, no. Because I commissioned this from a developer group, 
 
 I don't just want this app to be for me. As an artist, I want Show+Tell to help fellow artist too, especially those with limited means or who want just that little extra bit of quality to feel encouraged and share more of their art. 
 
-Are you a programmer? Got an interest in editors? The source code is available for Show+Tell. It uses Python, and it's yours to build with. Alter its output, add new features, and improve it the way you want to. I more than welcome it, I encourage it so you can help others show and tell!
+Are you a programmer? Got an interest in editors? The source code is available for Show+Tell. It uses Python, and it's yours to build with. Alter its output, add new features, and improve it the way you want to. I more than welcome it, I encourage it so you can help others show and tell their own work!
 
-So go ahead, change the name, alter the layout and add your own theme, port it to an OS that supports it, give it your own creative spin and either you can contact me here to add it (with full credits to you of course), or make your own github repo! This app isn't just mine, it's yours as well. It's everyone's.
+So go ahead, change the name, alter the layout and add your own theme, port it to an OS that supports it, give it your own creative spin! Either you can contact me via message on any of my socials/email on my profile, and I can add it here (with full credits to you of course), or you make your own github repo! This app isn't just mine, it's yours as well. It's everyone's.
 
 I hope you enjoy what this app has to offer, flaws and all, and I hope it helps you like it has been helping me!
